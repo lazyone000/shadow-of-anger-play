@@ -1,0 +1,18 @@
+{
+ "sparatore": {
+  "cell": 96,
+  "feet": 91
+ },
+ "poliziotto": {
+  "cell": 96,
+  "feet": 91
+ },
+ "ratto": {
+  "cell": 96,
+  "feet": 63
+ },
+ "medicoU": {
+  "cell": 96,
+  "feet": 95
+ }
+}
